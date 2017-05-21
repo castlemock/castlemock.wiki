@@ -71,13 +71,28 @@ Arguments:
 
 
 ### Random Float
+Coming soon 
 
 ### Random Integer
+Coming soon 
 
 ### Random Long
+Coming soon 
 
 ### Random Password
+Coming soon 
 
 ### Random String
+Coming soon 
 
 ### Random UUID
+Coming soon 
+
+## Example
+    <user>
+       <id>${RANDOM_LONG()}</id>
+       <name>${RANDOM_STRING()}</name>
+       <email>${RANDOM_EMAIL(domain="castlemock",min=5,max=10,topDomain"com")}</email>
+       <status>${RANDOM_ENUM(values=["active","inactive","locked"])}</status>>
+    </user>
+    
