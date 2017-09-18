@@ -71,22 +71,54 @@ Arguments:
 
 
 ### Random Float
-Coming soon 
+The Random Float will generate a random float value.
+
+<!-- Divider -->
+
+    ${RANDOM_FLOAT()}
 
 ### Random Integer
-Coming soon 
+The Random Integer will generate a random interger value.
+
+Arguments:
+* **min:** The min bound.
+* **max:** The max bound.
+
+<!-- Divider -->
+
+    ${RANDOM_INTEGER(min=0,max=10)}
 
 ### Random Long
-Coming soon 
+The Random Long will generate a random long value.
+
+<!-- Divider -->
+
+    ${RANDOM_LONG()}
 
 ### Random Password
-Coming soon 
+The Random Password will generate a random password
+
+Arguments:
+* **min:** The min length of the password.
+* **max:** The max length of the password.
+
+<!-- Divider -->
+
+    ${RANDOM_PASSWORD(min=0,max=10)}
 
 ### Random String
-Coming soon 
+The Random String will generate a random string with a length between 5 and 15.
+
+<!-- Divider -->
+
+    ${RANDOM_STRING()}
 
 ### Random UUID
-Coming soon 
+The Random UUID will generate a random UUID.
+
+<!-- Divider -->
+
+    ${RANDOM_UUID()}
 
 ## Example
     <user>
