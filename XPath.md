@@ -5,6 +5,7 @@ A default mocked response can be configured in case the incoming request would n
 
 ## Example
 
+### Request
 ```xml
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:web="http://www.castlemock.com/">
    <soapenv:Header/>
@@ -17,6 +18,7 @@ A default mocked response can be configured in case the incoming request would n
 </soapenv:Envelope>
 ```
 
+### XPath
 ```
 //Request/Name[text()='Karl']
 ```
