@@ -120,6 +120,29 @@ The Random UUID will generate a random UUID.
 
     ${RANDOM_UUID()}
 
+<!-- Divider -->
+
+### Path parameter
+Extract a path parameter from the URL and include it in the mocked response.
+
+Arguments:
+* **parameter:** The name of the parameter that will be extracted and included as a part of the mocked response.
+
+<!-- Divider -->
+
+    ${PATH_PARAMETER(parameter="{parameter}")}
+
+<!-- Divider -->
+
+#### Example:
+##### URL:
+    /test/{param1}
+
+##### Response:
+    <user>
+       <id>${PATH_PARAMETER(parameter="{param1}")}</id>
+    </user>
+
 ## Example
     <user>
        <id>${RANDOM_LONG()}</id>
