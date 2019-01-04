@@ -26,6 +26,9 @@ For more information about either Swagger or RAML, please see the following webp
 Multiple mocked responses can be created for each REST web service. Each mocked response has its status code and the response message. Header can also be defined and overwritten for mocked responses. The service can be configured that use different response strategy. A response strategy is the strategy of choosing which mocked response should be returned in the event of multiple mocked responses has been defined. There are currently two different response strategies:
 * Random: The random response strategy will choose a mocked response randomly.
 * Sequence: The sequence response strategy will return the mocked responses in a sequence. The sequence is defined in which order the mocked responses were created. The sequence will start from the beginning when it has reached its end.
+* XPath: REST projects can be configured to use XPath as a response strategy. The incoming request will match a predefined XPath definition for a mocked response (See XPath section for more information).
+* JSON Path: REST projects can be configured to use JSON Path as a response strategy. The incoming request will match a predefined JSON Path definition for a mocked response (See JSON Path section for more information).
+
 
 A mocked web service has a mode. The mode will determine how the mocked web service will act. There are currently six different modes available:
 * Mocked: The Mocked mode will use the defined mocked responses.
