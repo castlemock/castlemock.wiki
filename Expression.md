@@ -130,7 +130,7 @@ Arguments:
 
 <!-- Divider -->
 
-    ${PATH_PARAMETER(parameter="{parameter}")}
+    ${PATH_PARAMETER(parameter="parameter")}
 
 <!-- Divider -->
 
@@ -140,7 +140,7 @@ Arguments:
 
 ##### Response:
     <user>
-       <id>${PATH_PARAMETER(parameter="{param1}")}</id>
+       <id>${PATH_PARAMETER(parameter="param1")}</id>
     </user>
 
 <!-- Divider -->
@@ -153,7 +153,7 @@ Arguments:
 
 <!-- Divider -->
 
-    ${QUERY_STRING(query="{query}")}
+    ${QUERY_STRING(query="query")}
 
 <!-- Divider -->
 
@@ -163,7 +163,7 @@ Arguments:
 
 ##### Response:
     <user>
-       <id>${QUERY_STRING(query="{query}")}</id>
+       <id>${QUERY_STRING(query="query")}</id>
     </user>
 
 ## Example
