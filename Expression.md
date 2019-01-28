@@ -143,6 +143,29 @@ Arguments:
        <id>${PATH_PARAMETER(parameter="{param1}")}</id>
     </user>
 
+<!-- Divider -->
+
+### Query String
+Extract a URL query from the URL and include it in the mocked response.
+
+Arguments:
+* **query:** The name of the query that will be extracted and included as a part of the mocked response.
+
+<!-- Divider -->
+
+    ${QUERY_STRING(query="{query}")}
+
+<!-- Divider -->
+
+#### Example:
+##### URL:
+    /test?query=Hello
+
+##### Response:
+    <user>
+       <id>${QUERY_STRING(query="{query}")}</id>
+    </user>
+
 ## Example
     <user>
        <id>${RANDOM_LONG()}</id>
@@ -150,4 +173,3 @@ Arguments:
        <email>${RANDOM_EMAIL(domain="castlemock",min=5,max=10,topDomain"com")}</email>
        <status>${RANDOM_ENUM(values=["active","inactive","locked"])}</status>>
     </user>
-    
