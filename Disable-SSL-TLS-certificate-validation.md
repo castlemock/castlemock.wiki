@@ -1,0 +1,2 @@
+## Disable SSL/TLS certificate validation
+Castle Mock will by default validate the SSL/TLS certificate when connecting to external resource, such as when downloading WSDL or forwarding to another endpoint. Connecting to resource that has an invalid certificate will be rejected and fail. However, in certain scenarios you might want to disable to certificate validation, such as when testing internal environments. The certificate validation can therefore be disabled by setting the following variable to false: http.sslverify. Example: -Dhttp.sslverify=false
