@@ -166,6 +166,55 @@ Arguments:
        <id>${QUERY_STRING(query="query")}</id>
     </user>
 
+<!-- Divider -->
+
+### Body JSON Path
+Extract a value from the incoming JSON REST request based on the expression in the mocked response.
+
+Arguments:
+* **expression:** The JSON Path expression used to locate the value that will be extracted and used in the response instead of the actual expression.
+
+<!-- Divider -->
+
+    ${BODY_JSON_PATH(expression="$.store.book[?(@.price > 20)].author")}
+
+<!-- Divider -->
+
+#### Example:
+##### Incoming JSON Request Body:
+    {
+        "store": {
+            "book": [
+            {
+                "category": "fiction",
+                "author": "Herman Melville",
+                "title": "Moby Dick",
+                "isbn": "0-553-21311-3",
+                "price": 8.99
+            },
+            {
+                "category": "fiction",
+                "author": "J.R.R. Tolkien",
+                "title": "The Lord of the Rings",
+                "isbn": "0-395-19395-8",
+                "price": 22.99
+            }
+            ]
+        }
+    }
+
+##### Mocked response:
+    {
+        "result": "${BODY_JSON_PATH(expression="$.store.book[?(@.price > 20)].author")}"
+    }
+
+##### Response:
+    {
+        "result": "J.R.R. Tolkien"
+    }
+
+<!-- Divider -->
+
 ## Example
     <user>
        <id>${RANDOM_LONG()}</id>
