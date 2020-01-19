@@ -215,16 +215,6 @@ Arguments:
 
 <!-- Divider -->
 
-## Example
-    <user>
-       <id>${RANDOM_LONG()}</id>
-       <name>${RANDOM_STRING()}</name>
-       <email>${RANDOM_EMAIL(domain="castlemock",min=5,max=10,topDomain"com")}</email>
-       <status>${RANDOM_ENUM(values=["active","inactive","locked"])}</status>>
-    </user>
-
-<!-- Divider -->
-
 ### URL Host
 Extract the URL hostname from the incoming request and replace the expression with the hostname.
 
