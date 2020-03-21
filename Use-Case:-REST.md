@@ -1,4 +1,13 @@
-# Use Case: REST
+# REST
+
+- [Create a REST Project](#create-a-rest-project)
+- [Upload API specifications](#upload-api-specifications)
+- [Create mocked responses](#create-mocked-responses)
+- [Query Match](#query-match)
+- [XPath](#xpath)
+- [JSON Path](#json-path)
+- [Forward requests and record responses](#forward-requests-and-record-responses)
+- [Logging](#logging)
 
 ## Create a REST project
 Creating a new mocked REST project is easy! Click on the “New project” button on the project overview page to start creating a new REST project. Choose the project type to “REST”, give the project both a name and a description and then click on the OK button.
@@ -31,7 +40,6 @@ Multiple mocked responses can be created for each REST web service. Each mocked 
 * **Query Match:** The Query Match response strategy will use URL queries to match to a specific mocked response. The strategy allow three different settings: Match Any, Match Case and Match Regex. See example future down.
 * **Header Query Match:** The Header Path response strategy will use headers to match to specific mocked response. Similar to the Query Match response strategy, the strategy allow three different settings: Match Any, Match Case and Match Regex.
 
-
 A mocked web service has a mode. The mode will determine how the mocked web service will act. There are currently six different modes available:
 * **Mocked:** The Mocked mode will use the defined mocked responses.
 * **Disabled:** The Disable mode will disable the service. A service consumer will receive an error message if trying to invoke a disabled web service.
@@ -42,12 +50,6 @@ A mocked web service has a mode. The mode will determine how the mocked web serv
 
 Mocked responses can use expressions. Expressions are used to define how data in a response can be generated. An expression will be parsed and replaced with generated random data each time a mocked response is being returned. For more information on how expressions works, please go to the expression page.
 
-## Forward requests and record responses
-A web service can be configured to forward all incoming requests to the original endpoint and record all responses. This will allow you to quickly and easily create mocked responses.
-
-## Logging
-All incoming requests and outgoing responses will be logged. All these can be viewed on the event page or on the event tab for each individual web service. Each logged event will contain information such as date, status code, body and headers.
-
 ## Query Match
 Castle Mock will extract query parameters from a REST resource. The extracted query parameter will be presented to the user when creating or editing a mocked REST response. The user can then choose one of the query parameters and write a query. The query will be checked upon each incoming request if there REST method is configured to use Query Match as response strategy.
 
@@ -56,3 +58,95 @@ In order for Castle Mock to extract query parameters from the URL, the URI speci
 ### Example
 * **Incoming Request URL:** http://localhost:80/users?id=1
 * **Resource URI in Castle Mock:** /users?id={id}
+
+## XPath
+REST projects can be configured to use XPath as a response strategy. The incoming request will match a predefined XPath definition for a mocked response. The mocked response's XPath that matches the incoming request will be chosen as the response.
+
+A default mocked response can be configured in case the incoming request would not match any of the defined XPaths in the mocked responses.
+
+### Example
+
+#### Request
+```xml
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:web="http://www.castlemock.com/">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <web:Request>
+         <web:Name>Karl</web:Name>
+         <web:Country>Sweden</web:Country>
+      </web:Request>
+   </soapenv:Body>
+</soapenv:Envelope>
+```
+
+#### XPath
+```
+//Request/Name[text()='Karl']
+```
+
+## JSON Path
+REST projects can be configured to use JSON Path as a response strategy. The incoming request will match a predefined JSON Path definition for a mocked response. The mocked response's JSON Path that matches the incoming request will be chosen as the response.
+
+A default mocked response can be configured in case the incoming request would not match any of the defined JSON Paths in the mocked responses.
+
+### Example
+
+#### Request
+```json
+{
+  "store": {
+    "book": [
+      {
+        "category": "fiction",
+        "author": "J. K. Rowling",
+        "title": "Harry Potter and the Philosopher's Stone",
+        "isbn": "0-747-53274-5",
+        "price": 5.99
+      },
+      {
+        "category": "fiction",
+        "author": "Herman Melville",
+        "title": "Moby Dick",
+        "isbn": "0-553-21311-3",
+        "price": 8.99
+      },
+      {
+        "category": "fiction",
+        "author": "J.R.R. Tolkien",
+        "title": "The Lord of the Rings",
+        "isbn": "0-395-19395-8",
+        "price": 22.99
+      }
+    ],
+    "games": {
+      "title": "World Of Warcraft",
+      "developer": "Blizzard",
+      "price": 19.95
+    }
+  },
+  "expensive": 10
+}
+```
+
+### JSON Path
+
+The following expression will be matched if the incoming JSON has a book author named Nigel Rees.
+```
+$.store.book[?(@.author == 'Nigel Rees')]
+```
+
+The next expression will be matched if the incoming JSON has a book with a lower price of 10.
+```
+$.store.book[?(@.price < 10)]
+```
+
+The final expression will be matched if expensive is equal to 10
+```
+$.[?(@.expensive == 10)]
+```
+
+## Forward requests and record responses
+A web service can be configured to forward all incoming requests to the original endpoint and record all responses. This will allow you to quickly and easily create mocked responses.
+
+## Logging
+All incoming requests and outgoing responses will be logged. All these can be viewed on the event page or on the event tab for each individual web service. Each logged event will contain information such as date, status code, body and headers.
