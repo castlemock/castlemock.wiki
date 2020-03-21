@@ -20,7 +20,7 @@ One of the core architecture rules in Castle Mock is that everything should be b
 * **Persistence:** File, MongoDb
 * **Deployment:**, Jetty JAR, Apache Tomcat JAR, Apache Tomcat WAR
 
-![](https://castlemock.com/architecture.png)
+![](https://castlemock.com/architecture2.png)
 
 ### Core
 The Core component contains core models such as Project, Event and User. The component also contains the core service request and response definitions. Common utility classes that are shared between all types of mocking types can also be located here.
