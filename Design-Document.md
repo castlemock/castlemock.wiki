@@ -13,9 +13,9 @@
 * JSP (Planned to be replaced with React)
 
 ## Architecture
-**Castle Mock** has five components: Core, Repository, Web, App, Deploy. Each component is responsible for their respective area. Each component is also often divided into separate inner components that handles different mocking types, such as REST and SOAP. **Castle Mock** officially only supports REST and SOAP. However, there is nothing that says that it could not support other types in the future, such as LDAP, OAuth 2.0 or GraphQL. For that reason, **Castle Mock's** components are divided into two groups: Core/Basis and Mock. The Core/Basis components are required for the foundation and base of Castle Mock to function. The Mock components are designed and developed separately and mock one type specifically, such as REST or SOAP.
+**Castle Mock** has five components: Core, Repository, Web, App, Deploy. Each component is responsible for their respective area. Each component is also often divided into separate inner components that handles different mocking types, such as REST and SOAP. **Castle Mock** officially only supports REST and SOAP. However, there is nothing that says that it could not support other types in the future, such as LDAP, OAuth 2.0 or GraphQL. For that reason, **Castle Mock's** components are divided into two groups: Core/Basis and Mock. The Core/Basis components are required for the foundation and base of **Castle Mock** to function. The Mock components are designed and developed separately and mock one type specifically, such as REST or SOAP.
 
-One of the core architecture rules in Castle Mock is that everything should be built as a separate building blocks for maximum flexibility. There are three different types of building blocks: 
+One of the core architecture rules in **Castle Mock** is that everything should be built as a separate building blocks for maximum flexibility. There are three different types of building blocks: 
 * **Mocking:** REST, SOAP
 * **Persistence:** File, MongoDb
 * **Deployment:**, Jetty JAR, Apache Tomcat JAR, Apache Tomcat WAR
@@ -32,7 +32,7 @@ The Repository component is responsible for persisting all the data, such as the
 * MongoDB
 
 ### Web
-The Web component is responsible for everything that has to do with consumer interaction. This includes the web interface and REST API. Castle Mock is currently built using JSP. However, there are plans to replace JSP with React. The REST API is presented using Swagger and can be access by clicking the REST API link in any Castle Mock page on the down-right corner.
+The Web component is responsible for everything that has to do with consumer interaction. This includes the web interface and REST API. **Castle Mock** is currently built using JSP. However, there are plans to replace JSP with React. The REST API is presented using Swagger and can be access by clicking the REST API link in any **Castle Mock** page on the down-right corner.
 
 ### App
 The App component is responsible for assembling the Core, Repository and Web component and build a complete application. However, the App component does not specify on how the application should be deployed. That is done by any of the deployment components.
