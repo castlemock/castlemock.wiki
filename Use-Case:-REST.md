@@ -28,6 +28,8 @@ Multiple mocked responses can be created for each REST web service. Each mocked 
 * **Sequence:** The sequence response strategy will return the mocked responses in a sequence. The sequence is defined in which order the mocked responses were created. The sequence will start from the beginning when it has reached its end.
 * **XPath:** REST projects can be configured to use XPath as a response strategy. The incoming request will match a predefined XPath definition for a mocked response (See XPath section for more information).
 * **JSON Path:** REST projects can be configured to use JSON Path as a response strategy. The incoming request will match a predefined JSON Path definition for a mocked response (See JSON Path section for more information).
+* **Query Match:** The Query Match response strategy will use URL queries to match to a specific mocked response. The strategy allow three different settings: Match Any, Match Case and Match Regex. See example future down.
+* **Header Query Match:** The Header Path response strategy will use headers to match to specific mocked response. Similar to the Query Match response strategy, the strategy allow three different settings: Match Any, Match Case and Match Regex.
 
 
 A mocked web service has a mode. The mode will determine how the mocked web service will act. There are currently six different modes available:
@@ -45,3 +47,12 @@ A web service can be configured to forward all incoming requests to the original
 
 ## Logging
 All incoming requests and outgoing responses will be logged. All these can be viewed on the event page or on the event tab for each individual web service. Each logged event will contain information such as date, status code, body and headers.
+
+## Query Match
+Castle Mock will extract query parameters from a REST resource. The extracted query parameter will be presented to the user when creating or editing a mocked REST response. The user can then choose one of the query parameters and write a query. The query will be checked upon each incoming request if there REST method is configured to use Query Match as response strategy.
+
+In order for Castle Mock to extract query parameters from the URL, the URI specified in the Resource must include both the query parameter and its query parameter variable name.
+
+### Example
+* **Incoming Request URL:** http://localhost:80/users?id=1
+* **Resource URI in Castle Mock:** /users?id={id}
