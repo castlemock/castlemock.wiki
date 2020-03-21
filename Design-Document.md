@@ -64,4 +64,4 @@ The Deploy component provides different options on how the built application sho
 Each variable is declared as a final variable unless they are meant to be modified. The main reason for this is that it becomes clear for other developers on how the the variable is supposed to function.
 
 ### Builder pattern
-All Castle Mock's models should be implemented with a builder pattern and a test builder. This increases the readability for developers and makes it easier to work with. Test builders makes it easier for developers to write test without having to come up with fake test data for each test.
+All **Castle Mock's** models should be implemented with a builder pattern and a test builder. This increases the readability for developers and makes it easier to work with. Test builders makes it easier for developers to write test without having to come up with fake test data for each test.
