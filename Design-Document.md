@@ -42,3 +42,26 @@ The Deploy component provides different options on how the built application sho
 
 * Jetty: JAR
 * Apache Tomcat: JAR, WAR
+
+## Services and ServiceProcessor
+**Castle Mock** divides operations and functionalities into separate services. Each service is invoked by using the ServiceProcessor. The ServiceProcessor is responsible for routing to each service class, but also for logging and validation. The main reason for this design approach is to enable authentication on a service level in the future if **Castle Mock** allows plugins. The second reason for this approach is the each service, and its functionality, gets cleanly divided which makes it easier for testing and maintainability.
+
+![](https://castlemock.com/service-processor.png)
+
+### Example
+
+    final ReadSoapMockResponseOutput output = serviceProcessor.process(ReadSoapMockResponseInput.builder()
+        .projectId(soapProjectId)
+        .portId(soapPortId)
+        .operationId(soapOperationId)
+        .mockResponseId(soapMockResponseId)
+        .build());
+    final SoapMockResponse response = output.getMockResponse();
+
+## Code style
+
+### Final
+Each variable is declared as a final variable unless they are meant to be modified. The main reason for this is that it becomes clear for other developers on how the the variable is supposed to function.
+
+### Builder pattern
+All Castle Mock's models should be implemented with a builder pattern and a test builder. This increases the readability for developers and makes it easier to work with. Test builders makes it easier for developers to write test without having to come up with fake test data for each test.
