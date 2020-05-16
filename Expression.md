@@ -215,6 +215,36 @@ Arguments:
 
 <!-- Divider -->
 
+### Body XPath
+Extract a value from the incoming XML REST request based on the XPath expression in the mocked response.
+
+Arguments:
+* **expression:** The XPath expression used to locate the value that will be extracted and used in the response instead of the actual expression.
+
+<!-- Divider -->
+
+    ${BODY_XPATH(expression="//input/value/text()")}
+
+<!-- Divider -->
+
+#### Example:
+##### Incoming JSON Request Body:
+    <input>
+        <value>Test</value>
+    </input>
+
+##### Mocked response:
+    <output>
+        <result>${BODY_XPATH(expression="//input/value/text()")}</result>
+    </output>
+
+##### Response:
+    <output>
+        <result>Test</result>
+    </output>
+
+<!-- Divider -->
+
 ### URL Host
 Extract the URL hostname from the incoming request and replace the expression with the hostname.
 
