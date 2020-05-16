@@ -241,7 +241,7 @@ Arguments:
 <!-- Divider -->
 
 ### Body XPath
-Extract a value from the incoming XML REST request based on the XPath expression in the mocked response.
+Extract a value from the incoming XML request based on the XPath expression in the mocked response.
 
 Arguments:
 * **expression:** The XPath expression used to locate the value that will be extracted and used in the response instead of the actual expression.
