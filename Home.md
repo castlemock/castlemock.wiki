@@ -3,7 +3,7 @@
 - [About](#about)
 - [Download](#download)
 - [How to use](#how-to-use)
-- [Further reading](#query-match)
+- [Further reading](#further-reading)
 
 ## About
 
