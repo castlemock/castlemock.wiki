@@ -1,3 +1,9 @@
+## Table Of Content
+
+- [How do I load project files directly after the Docker container is initiated?](#how-do-i-load-project-files-directly-after-the-docker-container-is-initiated)
+- [Disable SSL/TLS certificate validation](#disable-ssl/tls-certificate-validation)
+- [Max size for uploaded files](#max-size-for-uploaded-files)
+
 ## How do I load project files directly after the Docker container is initiated?
 There are two ways to achieve this:
 
@@ -12,3 +18,19 @@ The following example uploads a SOAP project with the username 'admin' and passw
     -H "Authorization: Basic YWRtaW46YWRtaW4=" 
     -H "Content-Type: multipart/form-data" 
     -F "file=@project-soap-QrTaXl.xml;type=text/xml"
+
+## Disable SSL/TLS certificate validation
+Castle Mock will by default validate the SSL/TLS certificate when connecting to external resource, such as when downloading WSDL or forwarding to another endpoint. Connecting to resource that has an invalid certificate will be rejected and fail. However, in certain scenarios you might want to disable to certificate validation, such as when testing internal environments. The certificate validation can therefore be disabled by setting the following variable to false: http.sslverify. 
+
+### Example: 
+
+    -Dhttp.sslverify=false
+
+## Max size for uploaded files
+The max size for files being uploaded to Castle Mock is currently 20MB. It was previously using the implementation default value which is 1MB, but has been overridden to 20MB since 1.38.
+
+You can still increase the max size if 20MB isn't enough for you. This is done by providing the following property as a JVM argument: server.upload.max-size
+
+### Example:
+
+     server.upload.max-size=50MB
