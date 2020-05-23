@@ -4,6 +4,8 @@
 - [Download](#download)
 - [How to use](#how-to-use)
 - [Further reading](#further-reading)
+- [Development](#development)
+- [License](#license)
 
 ## About
 
@@ -45,6 +47,28 @@ Upon successful login, you will be able to create both SOAP and REST projects. S
 - [Docker](https://github.com/castlemock/castlemock/wiki/Docker)
 - [FAQ](https://github.com/castlemock/castlemock/wiki/FAQ)
 
-### Development
+## Development
 
+- [Contribute](https://github.com/castlemock/castlemock/blob/master/CONTRIBUTE.md)
 - [Design Document](https://github.com/castlemock/castlemock/wiki/Design-Document)
+
+
+## License
+
+**Castle Mock** is **licensed** under the **[Apache License](https://github.com/castlemock/castlemock/blob/master/LICENSE)**. The terms of the license are as follows:
+
+    Apache License
+
+    Copyright 2015 Karl Dahlgren and a number of other contributors.
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
