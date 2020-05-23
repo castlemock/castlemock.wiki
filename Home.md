@@ -1,3 +1,10 @@
+## Table Of Content
+
+- [About](#about)
+- [Download](#download)
+- [How to use](#how-to-use)
+- [Further reading](#query-match)
+
 ## About
 
 Castle Mock is a web application that provides the functionality to mock out RESTful APIs and SOAP web services. This functionality allows client-side developers to completely mimic a server side behaviour and shape the responses themselves.
@@ -10,7 +17,7 @@ Castle Mock is completely free and open source (Apache License). It is built wit
 
 Non-source downloads such as WAR files can be found on our website: [https://www.castlemock.com/](https://www.castlemock.com/).
 
-## Usage
+## How to use
 
 Castle Mock can be downloaded as Java Web Archive (.war) file and be deployed on a Apache Tomcat server (Apache Tomcat 7.0 or higher). Castle Mock can also be deployed by using Docker. For more information go to the offical Castle Mock Docker page: [https://hub.docker.com/r/castlemock/castlemock/](https://hub.docker.com/r/castlemock/castlemock/).
 
@@ -25,4 +32,15 @@ This will prompt you the login screen. When logging for the first time use the f
 
 It is recommended that the administrator profile gets updated with a more secure password. This is accomplish by going to the user page and choosing to update the profile.
 
-Upon successful login, you will be able to create both SOAP and REST projects. SOAP and REST resources can either be created manually or created by importing resource descriptions, such as WSDL and WADL. All created resources can be mocked multiple times. Each resource can also be configured to have different response strategies, such as random and sequence
+Upon successful login, you will be able to create both SOAP and REST projects. SOAP and REST resources can either be created manually or created by importing resource descriptions, such as WSDL and WADL. All created resources can be mocked multiple times. Each resource can also be configured to have different response strategies, such as random and sequence.
+
+## Further reading
+
+- [Use Castle Mock](https://github.com/castlemock/castlemock/wiki/Use-Castle-Mock)
+   - [SOAP](https://github.com/castlemock/castlemock/wiki/Use-Case:-SOAP)
+   - [REST](https://github.com/castlemock/castlemock/wiki/Use-Case:-REST)
+- [Expression](https://github.com/castlemock/castlemock/wiki/Expression)
+   - [XPath](https://github.com/castlemock/castlemock/wiki/XPath)
+   - [JSON Path](https://github.com/castlemock/castlemock/wiki/JSON-Path)
+- [Docker](https://github.com/castlemock/castlemock/wiki/Docker)
+- [FAQ](https://github.com/castlemock/castlemock/wiki/FAQ)
