@@ -1,4 +1,4 @@
-## How do I load projects file directly after the Docker container is initiated?
+## How do I load project files directly after the Docker container is initiated?
 There are two ways to achieve this:
 
 1. **Docker volume:** Create a Docker volume and store the Castle Mock files outside the Docker container. More information and example can be found on the following wiki page: https://github.com/castlemock/castlemock/wiki/Docker#persistence 
