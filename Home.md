@@ -13,7 +13,7 @@ Castle Mock can create mocked services based on WSDL, WADL, Swagger and RAML def
 
 Castle Mock is completely free and open source (Apache License). It is built with Java and the application itself is deployed to an Apache Tomcat server.
 
-## Downloads
+## Download
 
 Non-source downloads such as WAR files can be found on our website: [https://www.castlemock.com/](https://www.castlemock.com/).
 
