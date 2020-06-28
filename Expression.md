@@ -37,6 +37,14 @@ Each type of expression have predefined set of allowed arguments. An argument is
 * Number: The number argument is representing a Double value.
 * Array: An array can contain multiple values with mixed types.
 
+## Example
+    <user>
+       <id>${RANDOM_LONG()}</id>
+       <name>${RANDOM_STRING()}</name>
+       <email>${RANDOM_EMAIL(domain="castlemock",min=5,max=10,topDomain"com")}</email>
+       <status>${RANDOM_ENUM(values=["active","inactive","locked"])}</status>>
+    </user>
+
 ## Expressions
 
 ### Random Boolean
@@ -290,13 +298,3 @@ Extract the URL hostname from the incoming request and replace the expression wi
     {
         "result": "https://castlemock.com/use-castle-mock/"
     }
-
-<!-- Divider -->
-
-## Example
-    <user>
-       <id>${RANDOM_LONG()}</id>
-       <name>${RANDOM_STRING()}</name>
-       <email>${RANDOM_EMAIL(domain="castlemock",min=5,max=10,topDomain"com")}</email>
-       <status>${RANDOM_ENUM(values=["active","inactive","locked"])}</status>>
-    </user>
