@@ -2,6 +2,7 @@ Table Of Content
 ----
 
 - [Introduction](#introduction)
+- [Example](#example)
 - [Expressions](#expressions)
    - [Random Boolean](#random-boolean)
    - [Random Date](#random-date)
@@ -21,7 +22,6 @@ Table Of Content
    - [Body JSON Path](#body-json-path)
    - [Body XPath](#body-xpath)
    - [URL Host](#url-host)
-- [Example](#example)
 
 ## Introduction
 
