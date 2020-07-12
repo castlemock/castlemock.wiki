@@ -1,6 +1,6 @@
 ## Table Of Content
 
-- [I get an error when I upload my WSDL file. Why?](#i-get-an-error-when-i-upload-my-wsdl-file-.-why?)
+- [I get an error when I upload my WSDL file. Why?](#i-get-an-error-when-i-upload-my-wsdl-file-why)
 - [How do I load project files directly after the Docker container is initiated?](#how-do-i-load-project-files-directly-after-the-docker-container-is-initiated)
 - [Disable SSL and TLS certificate validation](#disable-ssl-and-tls-certificate-validation)
 - [Max size for uploaded files](#max-size-for-uploaded-files)
