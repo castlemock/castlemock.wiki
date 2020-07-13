@@ -6,7 +6,7 @@
 - [Max size for uploaded files](#max-size-for-uploaded-files)
 
 ## I get an error when I upload my WSDL file. Why?
-WSDL files can be quite tricky to parse and we notice that a lot of WSDL files are structured differently. For that reason, we have experienced issues with parsing WSDL files. We are more than happy to help you to figure out why Castle Mock is unable to parse your WSDL file. However, the WSDL file needs to obfuscate and minimize your WSDL files before sending it to us. We will **NOT** accept any WSDL files that can be connected or tied to a company, organization or government. Please send the WSDL file as an attachment and not as a link. 
+WSDL files can be quite tricky to parse and we notice that a lot of WSDL files are structured differently. For that reason, we have experienced issues with parsing WSDL files. We are more than happy to help you to figure out why Castle Mock is unable to parse your WSDL file. However, the WSDL file **NEEDS TO** be obfuscate and minimized before before sending it to us. We will **NOT** accept any WSDL files that can be connected or associated with a company, organization or government. Please send the WSDL file as an attachment and not as a link. 
 
 ## How do I load project files directly after the Docker container is initiated?
 There are two ways to achieve this:
