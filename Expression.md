@@ -22,6 +22,7 @@ Table Of Content
    - [Body JSON Path](#body-json-path)
    - [Body XPath](#body-xpath)
    - [URL Host](#url-host)
+   - [Faker](#faker)
 
 ## Introduction
 
@@ -298,3 +299,30 @@ Extract the URL hostname from the incoming request and replace the expression wi
     {
         "result": "https://castlemock.com/use-castle-mock/"
     }
+
+<!-- Divider -->
+
+### Faker
+The Faker expression will generate fake data, such as first name, price and street address.
+
+
+Arguments:
+* **api:** The Faker API methods used to transform. This is a Spring Expression Language (SpEL) with a Faker instance as the root object used to evaluate an expression. For example, name().fullName() is equivalent to new Faker().name().fullName().
+* **locale:** One of the Java Faker supported locales used to instanciate Faker class. This argument is optional, and if omited "en" is used by default.
+
+
+<!-- Divider -->
+
+    ${FAKER(api="api", locale="locale")}
+
+<!-- Divider -->
+
+#### Example:
+
+    ${FAKER(api="name().firstName()")}
+    ${FAKER(api="number().numberBetween(1, 2)")} - params int
+    ${FAKER(api="number().numberBetween(2147483647000L, 2147483647001L)")} - params long with L suffix
+    ${FAKER(api="commerce().price(10.5, 1000.29)")} - params double
+    ${FAKER(api="address().streetAddress(true)")} - params boolean
+    ${FAKER(api="address().zipCodeByState('FL')")} - param String
+    ${FAKER(api="new java.text.SimpleDateFormat('YYYY-MM-dd').format(date().future(7, T(java.util.concurrent.TimeUnit).DAYS, new java.util.Date()))")}
