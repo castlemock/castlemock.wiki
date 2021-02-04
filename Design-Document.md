@@ -17,7 +17,7 @@
 
 ## Technology
 
-* Java 8+
+* Java 11+
 * Spring Boot 2
 * Apache Tomcat / Jetty
 * Antlr
