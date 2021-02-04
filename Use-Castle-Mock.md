@@ -4,7 +4,7 @@
 Castle Mock has the following prerequisites:
 * A machine with 256 MB of RAM, although more than 512MB is recommended
 * The following software installed:
-   * Java 8
+   * Java 11
    * Apache Tomcat (8.0 or higher)
 
 ## Install and run Castle Mock
