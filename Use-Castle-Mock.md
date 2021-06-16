@@ -9,7 +9,7 @@ Castle Mock has the following prerequisites:
 
 ## Install and run Castle Mock
 
-Castle Mock is deployed on a Apache Tomcat server (Apache Tomcat 8.0 or higher).  No additional configurations are required in order to get Castle Mock up and running.
+Castle Mock is deployed on a Apache Tomcat server (Apache Tomcat 8.5 or 9).  No additional configurations are required in order to get Castle Mock up and running.
 
 Please see the following page for more information about Apache Tomcat: https://tomcat.apache.org
 
